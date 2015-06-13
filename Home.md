@@ -1,4 +1,4 @@
-![LOGO](../images/logo_small.png?raw=true)
+![LOGO](https://raw.githubusercontent.com/wiki/horrorho/LiquidDonkey/images/logo_small.png?raw=true)
 ## LiquidDonkey 
 Download iCloud backups. 
 
